@@ -1,0 +1,16 @@
+[Unit]
+Description=AS5600 UDP collector
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/as5600_collector /var/lib/as5600-collector/data
+Restart=on-failure
+RestartSec=2
+User=root
+WorkingDirectory=/var/lib/as5600-collector
+LimitNOFILE=4096
+
+[Install]
+WantedBy=multi-user.target

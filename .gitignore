@@ -1,0 +1,12 @@
+.DS_Store
+**/credentials.private.h
+**/build/
+**/cmake-build-*/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/CTestTestfile.cmake
+**/Testing/
+*.bin
+*.csv
+*.log
